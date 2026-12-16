@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>The Decline of Literacy for Generations Z and Alpha</title>
+ <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+  body {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 19px;
+    color: #222222;
+    background-color: #FFFFFF;
+    margin: 0;
+    padding:50px 25px;
+  }
+
+  .article {
+    max-width:680px;
+    margin: 0 auto;
+  }
+
+  header {
+    text-align:center;
+    margin-bottom: 40px;
+  }
+
+  h1 {
+    color: #B00020;
+    font-size: 44px;
+    line-height:1.15;
+  }
+
+  .byline  {
+    color: #666666
+    font-size:27px;
+    margin: 0;
+  }
+/* section headings */
+  h2 {
+      font-size: 30px;
+        padding-bottom:8px;
+      border-bottom:2px solid #B00020;
+  }
+
+  /* article text */
+  p {
+    line-height: 1.7;
+  }
+    /* chat bubbles */
+  .chat {
+    margin: 30px 0;
+    font-size: 17px;
+  } 
+  .bubble {
+    max-width: 80%;
+    padding: 12px 16px;
+    margin: 0 0 12px 0;
+    border-radius: 18px;
+    line-height: 1.5;
+  }
+  .bubble.user {
+    background-color:#B00020;
+    color: #FFFFFF;
+    margin-left: auto;
+    border-bottom-right-radius: 4px;
+  }
+    .bubble.ai {
+      background-color:#F2F2F2;
+      color:#222222;
+      margin-right: auto;
+      border-bottom-left-radius:4px;
+    }
+/* works cited */
+   works-cited {
+   line-height: 1.7;
+   padding-left: 20px;
+  }
+  
+ </style>
+</head>
+
+<body>
+  <div class="article">
+
+ <!-- title -->
+
+ <header>
+ <h1>The Decline of Literacy for Generations Z and Alpha</h1>
+ <p class="byline">By Nicholas Rubiera</p>
+ </header>
+
+ <!-- intro -->
+    <p>“Chat, read this data for me.”</p>
+    <p>It took about 30 seconds for ChatGPT to read these national reading scores and how the tests were administered. It’s not just data I sometimes need help with. Sometimes I use AI for textbooks, novel chapters, even articles because I’m trying to meet a deadline. I’m confident I can read critically, but I will admit I’m a lot slower at it than I would be if I took the time to actually read. Hedonistic reading is reading for pure enjoyment outside of the curriculum. Once AI tools and coursework became almost exclusively online, I’ve read a lot less in general.</p>
+    <p>Even with an enthusiasm for learning and a love for books, I strive to be competitive academically. I’m also trying my best to be young and turnt. Combined with the notion that I can think critically and know I can read and write, it should be fine to use AI tools. Well, that’s probably what everyone is thinking. Just using it to get it done faster.</p>
+    <p>In conversations with my younger brother, who is currently in the 10th grade, I’m afraid he has no shame using ChatGPT for every little thing when it comes to school, forget reading books for fun. But his experience through primary school compared with mine tells a story of two sides of Gen Z: one who had to learn to read books and write essays and one who will always have powerful tools at his fingertips.</p>
+    <p>It wasn’t just my teenage brother. As an active member of the National Honor Society at my high school, I was excited to read to second-grade elementary school students local to my school. With a kind and patient attitude, I still found it almost impossible to read simple picture books to my group. They couldn’t stay still, follow the story, or answer questions. Of course, I considered the excitement of my presence, being an older kid and all, but the attitude and energy toward reading weren’t comparable to my early elementary reading days.</p>
+    <p>To confirm my observations, I looked for on-the-ground journalists covering the issues. There weren’t a lot of results. What I did find were testimonies from teachers, one specifically from TMZ of <a href="https://www.tiktok.com/t/ZPFrd2koW/" target="_blank" rel="noopener">a high school English teacher who broke into tears because his students couldn’t read.</a> It’s not just him; <a href="https://www.tiktok.com/t/ZPFrRF6ss/" target="_blank" rel="noopener">middle school and elementary teachers and parents have shared anecdotes that students aren’t comprehending literature and, more universally, are relying on AI tools for coursework.</a> In early September 2026, <a href="https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-and-chancellor-samuels-put-students-first-with-nat" target="_blank" rel="noopener">Mayor Mamdani and Chancellor Samuels announced that AI sites will be banned, as well as personal devices like phones, in school buildings.</a></p>
+    <p>Broadening the scope of literacy for youth in 2026, each cohort has a unique shared experience of what being literate is. My hypothesis is that the decline started with the increased accessibility of smartphones in the 2010s and, consequently, their development. This corroborates what ChatGPT says when comparing generational differences, kind of. With limited data on how AI usage pairs with literacy performance, I could pinpoint 2020 as the year the shift happens.</p>
+    <p>A closer look at the numbers will reveal the decline started long before 2020, which can’t be explained by a single event or pattern. Answers won’t come from test scores alone. Middle school and high school score averages indicate the decline started in the early to mid 2010s.</p>
+    <p>The National Assessment of Educational Progress (NAEP) measures what U.S. students know in the subjects of reading, mathematics, and science. The data I used was from grades 4, 8, and 12 from 1992 to 2024. The scores between grades cannot be compared, and only previous assessments of the same grade can be compared. Grade 12 assessment averages are based on a comparatively smaller number of students, with 1,500 schools and 24,000 student scores, compared to grades 4 and 8 with 5,000–6,000 schools and over 110,000 students assessed.</p>
+    <p>Recent declines in U.S. students’ reading performance reflect a longer-running educational problem rather than one that began with the rollout of generative artificial intelligence tools. The NAEP data shows average reading scores of fourth and eighth grade peaked in 2015 and 2013, respectively, before declining. Although these results do not capture reading comprehension in totality or establish the causes of the declines, they support investigating students’ engagement with reading materials and opportunities for hedonistic and independent reading.</p>
+    <p>I bring AI into the fold of this investigation not as a support tool but as a research subject, testing its ability to interpret the issue against my own independent analysis and observations in my life.</p>
+    <!-- section 1 -->
+    <h2>Did reading scores fall, and when did the decline start?</h2>
+    
+    <!-- graph 1 - impoerted from data wrapper -->
+    <iframe title="Average NAEP Reading Scale Scores by Grade (1992–2024)" aria-label="Small multiple line chart" id="datawrapper-chart-u3GWI" src="https://datawrapper.dwcdn.net/u3GWI/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="274" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+    
+    <!-- ai chat bubbles 1 -->
+
+  <div class="chat">
+    <div class="bubble user">Perplexity, according to this chart, did reading scores fall, and when did the decline start?</div>
+    <div class="bubble ai">For grades 4 and 8, the drop begins after the peaks in the mid-to-late 2010s. It then steepens toward 2024.</div>
+  </div>
+
+    <p>NAEP scores run on a 0–500 scale and can only be compared by grade, with <a href="https://www.nagb.gov/content/dam/nagb/en/documents/what-we-do/quarterly-board-meeting-materials/2023-11/2-naep-assessment-schedule-materials.pdf" target="_blank" rel="noopener">gaps due to testing priorities: grades 4 and 8 every 2 years and grade 12 roughly every 4 years.</a></p>
+    <p>Grade 4 saw a record high average of 222.5 before a steady decline of 7.5 points by 2024. The ten-year decrease is much like grade 8’s, declining from its peak of 267.6 points in 2013 to 258 points. NAEP’s scores reflect a pivotal transition in reading comprehension patterns across three different age groups, all peaking between 2013 and 2015.</p>
+    <p>In response to the pandemic and the transition to remote learning, <a href="https://www.edweek.org/technology/schools-need-more-money-for-students-home-internet-education-groups-tell-congress/2022/10" target="_blank" rel="noopener">the federal government invested over 7 billion dollars in devices and home internet, reaching 14 million students by October 2022</a>, according to Education Week. The transition to learning on online platforms made computers a required tool to engage with coursework and learning post-pandemic for millions of students.</p>
+    <p>Considering minimum and maximum scores in the period across grades, it’s evident that scores dwindled from their recorded peaks in the early to mid 2010s, negating my informal assumption that students started reading less after transitioning to more digital curriculums.</p>
+    <p>I was amused to see Perplexity incorrectly conclude the score peak years were in the mid-to-late 2010s. However, these scores reflect a pattern of timing for the trend of lower skills. It doesn’t explain why grade 12 followed the pattern of descending post-2013, despite having more experience reading and writing prior to the availability of laptops and generative AI.</p>
+    <p>In discourse over AI integration in academia, especially student use, teachers attribute a decline in the quality of work to ChatGPT’s public launch of its generative AI tools back in 2022. A user in an r/askteacher thread writes, <a href="https://www.reddit.com/r/AskTeachers/comments/1j1voyq/teachers_opinions_on_ai/" target="_blank" rel="noopener">“saving you a few minutes of writing a shitty essay nobody's going to care about by next week? it certainly won't help me grade students work because i don't believe in standardized number grades ticking points off pointless rubrics - i believe in feedback. dialogue. human connection and interaction with the way we create and articulate.”</a> Their frustration is rooted in the social dynamics of education between teacher and student, one that AI completely takes away by being designed to give the answer queried as effectively as possible. Consider the consequence of its efficiency when asked to summarize reading or cite quotes.</p>
+    <p>While this is a factor in influencing exam scores, <a href="https://newsroom.collegeboard.org/new-research-majority-high-school-students-use-generative-ai-schoolwork" target="_blank" rel="noopener">College Board reports high school students’ use of GenAI tools for schoolwork is growing, increasing from 79% to 84% between January and May 2025.</a></p>
+    <p>To deconstruct the severity of the issue, I inquired with Gemini about the scale of available data.</p>
+
+    <!-- section 2 -->
+    <h2>How many students are affected?</h2>
+    
+    <!-- graph 2 -->
+    <iframe title="Percentage of Grade 8 Students Scoring Below Basic by Socioeconomic Status (1998–2024)" aria-label="Line chart" id="datawrapper-chart-M9Ksk" src="https://datawrapper.dwcdn.net/M9Ksk/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="443" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+
+    <p>Average scale scores understate the stakes of the literacy crisis. A 7.5-point average drop in 4th grade and a 9.6-point average drop in 8th grade don’t capture the urgency of these pivots. Students who performed “Below Basic” can help us understand the differences in academic needs among students. <a href="https://nces.ed.gov/nationsreportcard/tdw/analysis/describing_achiev.aspx" target="_blank" rel="noopener">This NAEP achievement level ranks below partial mastery of reading or math knowledge and skills.</a></p>
+    <p>To further investigate the impact this has on students nationwide, I asked Gemini to quantify the students who demonstrate the most need in reading comprehension.</p>
+  <!-- ai chat bubble 2 -->
+
+    <div class="chat">
+      <div class="bubble ai">National assessment data from the 2024 National Assessment of Educational Progress (NAEP)—the most recent nationwide benchmark available—shows that 40% of U.S. 4th graders and 33% of 8th graders score below the NAEP Basic reading level, meaning they lack foundational comprehension skills.</div>
+    </div>
+
+    <p>Grade 4’s ratio of underperforming students peaked in 2000, with 40.5% scoring Below Basic, before descending to a record low of 31.2%. Fifteen years of progress in lowering the number of underperforming students evaporates after the record mid-2010s mark, climbing back up to 39.8% in 2024. This happens to be the year the Gen Alpha cohort entered the data for grade 4.</p>
+    <p>The trajectory of struggling students roughly mirrors 8th-grade stats, with scores demonstrating increases after 2013—a record low of 22.2%—up until 2024, with an all-time high of 32.9%. Limited data points for grade 12 follow the same shape, with assessment gaps and score trends aligning more closely with 8th-grade figures. Gemini cites NAEP data across the three grades, highlighting the same points I collected from the dataset, with 4th graders 9% higher on average than 8th and 12th graders across all years and 7% above grade 8 in 2024.</p>
+    <p>My brother’s cohort sits in the 8th-grade 2024 average scores, where the percent of students performing Below Basic peaks.</p>
+    <p>“Yo, how do you know how to write an essay?”</p>
+    <p>“By writing it, stupid.”</p>
+    <p>“Oh, so Chat writes your essays.”</p>
+    <p>“No, I just rewrite what Chat says in my own words.”</p>
+    <p>“What if you have to read a book to write it?”</p>
+    <p>“You know you can upload the book to Chat, right?”</p>
+    <p>The conversation got productive from there, but yeah, he’s a donut.</p>
+    <p>The Texas high school teacher who went viral shares, “We had two paragraphs to read—these are seventeen- and eighteen-year-old kids and they couldn’t fill in 4 words—I gave them the answers before we even had the problem.”</p>
+    <p>National averages from NAEP tell us how many students are falling behind, but they treat classrooms as points of data, as if they all start from the same baseline. The Texas teacher expresses fear for his Black students, which raises the issue of disparities in the classroom and between schools. To see who is bearing the collapse of reading education, I broke down the NAEP data by economic status.</p>
+    
+    <!-- section 3 -->
+    <h2>Who is affected?</h2>
+
+    <!-- graph 3 -->
+    <iframe title="Percentage of Students Scoring Below Basic in Reading by Grade (1992–2024)" aria-label="Line chart" id="datawrapper-chart-7BFSE" src="https://datawrapper.dwcdn.net/7BFSE/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="395" data-external="1"></iframe><script type="text/javascript">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+    <p>What Gemini failed to acknowledge, in answering how many are affected, are key demographics that reflect socioeconomic inequality in academic performance. Grade 8 students who fit into the not economically disadvantaged category score Below Basic less often than economically disadvantaged students, by 21 to 25 percentage points from 1998 to 2024. <a href="https://nces.ed.gov/nationsreportcard/guides/groups.aspx" target="_blank" rel="noopener">NAEP qualification for economically disadvantaged status is based on eligibility for the National School Lunch Program, a poverty indicator.</a> What’s interesting about the figure is how the lines’ shapes mirror each other in increases and decreases until today, with the most recent rise accelerating after 2017 across both groups and all students. It’s worth noting that the share of economically disadvantaged students scoring Below Basic rose from 34% to 46% from 2013 to 2024.</p>
+    <p>I asked Meta AI, using my cleaned dataset, “What group from NAEP’s data shows the most need for support in reading comprehension?”</p>
+    
+    <!-- ai chat bubble 3 -->
+    <div class="chat">
+      <div class="bubble ai">Economically disadvantaged students — by a wide margin, in every grade in your file. In the most recent year in the data, 2024, they have both the lowest average scores and the highest share scoring Below Basic in reading.</div>
+    </div>
+
+    <p>Its response aligned with my initial observations of disparities in race and disability. According to Learning Policy Institute research, partners and teachers advocate for intervention to improve programming and quality of education, while wealthier areas collect more local tax money for schools, aligning with the data showing that <a href="https://www.countyhealthrankings.org/health-data/community-conditions/social-and-economic-factors/education/school-funding-adequacy?year=2025" target="_blank" rel="noopener">economically advantaged students outperform their counterparts on average.</a></p>
+    <p>During my spring semester sophomore year in Seville, Spain, I was privileged to help teach English to elementary Spanish students. Once a week, I would work with small groups of two to teach English vocabulary and evaluate their progress. In contrast to my experience working with local public school elementary students, the private institution I observed had a different attitude toward reading and learning English. While I can’t speak to the general Spanish curriculum, I observed that students were more willing to engage with reading material and practice what they’d learned. Having cultural awareness of socioeconomic differences, I can see the difference in attitudes toward reading when a school has fewer resources and students lack full access to academic enrichment.</p>
+    <p>While private school students in Seville have smaller group learning and enrichment resources to engage in reading voluntarily, nearly half of economically disadvantaged 8th-grade NAEP test-takers score at the Below Basic level, up from 34% in 2013, compared to 22% of their advantaged counterparts. The 21-to-25 percentage point gap between the two status groups hasn’t changed in over 25 years of data, roughly sharing increases and decreases in the same years.</p>
+    <p>Meta’s response to my inquiry on affected groups correctly identified disparities in economic status. But identifying the gap isn’t enough. The models can’t understand the difference between experiencing a classroom where a student is excited to read and one where screens and AI shortcuts replace sustained reading. Building off the Texas teacher and similar testimonies, there is an emotional aspect of the discourse that makes the difference between finding causation for the issue and hearing the educators whose jobs are being affected by cultural shifts in reading comprehension.</p>
+
+    <!-- section 4 -->
+    <h2>Call to action</h2>
+
+    <p>Analysis from ChatGPT, Perplexity, Gemini, and Meta AI against my close reading of the 1992–2024 NAEP data set uncovered a weakness in generative AI models. While successful in recognizing broad patterns, they failed to articulate the struggles in the classroom that I learned from teacher testimonies and interviews with my brother, as well as what I’ve observed in my own education and lived experience. Behind the socioeconomic gaps are students who are challenged within a system not suited to support their reading enrichment and who will consequently rely on these tools.</p>
+    <p>While I was able to critically deconstruct AI responses and identify blind spots, I fear for my brother’s foundational critical thinking skills. I will continue to clown him for using AI and, hopefully, convince him more seriously.</p>
+    <p>The crisis moves beyond classrooms, into reading in general. Media literacy, misinformation about politics, and people’s relationships with books are on the line for these generations. The decades-long gap between socioeconomic groups has implications of literacy becoming a luxury skill and of under-resourced students becoming disadvantaged and reliant on these tools.</p>
+    <p>Banning phones and AI in schools isn’t enough. Schools and policymakers need reform targeted at giving students the resources they need for sustained reading of physical books. Students need to develop their relationship with AI and technology as a tool, learn to challenge themselves, and build genuine interest in reading things they enjoy. The cultural challenge to this is: how do we encourage youth to return to a traditional practice that takes time and discipline, with tools that are instant?</p>
+
+    <!-- works cited section -->
+    <h2>Works Cited</h2>
+
+    <class="works-cited">
+      <li> <a href="https://www.tiktok.com/t/ZPFrd2koW/" target="_blank" rel="noopener">https://www.tiktok.com/t/ZPFrd2koW/</a></li>
+      <li><a href="https://www.tiktok.com/t/ZPFrRF6ss/" target="_blank" rel="noopener">https://www.tiktok.com/t/ZPFrRF6ss/</a></li>
+      <li><a href="https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-and-chancellor-samuels-put-students-first-with-nat" target="_blank" rel="noopener">https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-and-chancellor-samuels-put-students-first-with-nat</a></li>
+      <li> <a href="https://www.nagb.gov/content/dam/nagb/en/documents/what-we-do/quarterly-board-meeting-materials/2023-11/2-naep-assessment-schedule-materials.pdf" target="_blank" rel="noopener">https://www.nagb.gov/content/dam/nagb/en/documents/what-we-do/quarterly-board-meeting-materials/2023-11/2-naep-assessment-schedule-materials.pdf</a> </li>
+      <li><a href="https://www.edweek.org/technology/schools-need-more-money-for-students-home-internet-education-groups-tell-congress/2022/10" target="_blank" rel="noopener">https://www.edweek.org/technology/schools-need-more-money-for-students-home-internet-education-groups-tell-congress/2022/10</a></li>
+      <li><a href="https://www.reddit.com/r/AskTeachers/comments/1j1voyq/teachers_opinions_on_ai/" target="_blank" rel="noopener">https://www.reddit.com/r/AskTeachers/comments/1j1voyq/teachers_opinions_on_ai/</a></li>
+      <li><a href="https://newsroom.collegeboard.org/new-research-majority-high-school-students-use-generative-ai-schoolwork" target="_blank" rel="noopener">https://newsroom.collegeboard.org/new-research-majority-high-school-students-use-generative-ai-schoolwork</a></li>
+      <li><a href="https://nces.ed.gov/nationsreportcard/tdw/analysis/describing_achiev.aspx" target="_blank" rel="noopener">https://nces.ed.gov/nationsreportcard/tdw/analysis/describing_achiev.aspx</a></li>
+      <li><a href="https://nces.ed.gov/nationsreportcard/guides/groups.aspx" target="_blank" rel="noopener">https://nces.ed.gov/nationsreportcard/guides/groups.aspx</a></li>
+      <li> <a href="https://www.countyhealthrankings.org/health-data/community-conditions/social-and-economic-factors/education/school-funding-adequacy?year=2025" target="_blank" rel="noopener">https://www.countyhealthrankings.org/health-data/community-conditions/social-and-economic-factors/education/school-funding-adequacy?year=2025</a> </li>
+ 
+
+  </div>
+</body>
+</html>
